@@ -1,48 +1,64 @@
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=193549&height=120&section=header"/>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Roboto&weight=500&size=32&center=true&vCenter=true&width=800&height=100&lines=Bem-vindo+ao+perfil+de+Arthur;Desenvolvedor+apaixonado+por+tecnologia.&color=#1a73e8)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&center=true&vCenter=true&width=800&height=70&lines=Arthur+Lucas+|+Engenharia+da+Computação;Foco+em+Cibersegurança,+Hacker+Ético+e+Defesa;Técnico+em+Redes+|+Hardening+de+Sistemas)](https://git.io/typing-svg)
 
+## 🛡️ Sobre Mim & Posicionamento
 
+Formando em **Engenharia da Computação** (10º período) e **Técnico em Redes de Computadores**. Atuo com foco prático em **Cibersegurança, Segurança Ofensiva Ética e Defensiva (Hardening)**. 
 
+Combino os fundamentos de protocolos de rede e arquitetura de computadores para identificar superfícies de ataque, auditar logs, configurar defesas em camadas e automatizar análises de segurança.
 
-## Estatísticas 
+- 🎯 **Objetivo:** Analista de Segurança da Informação / Hacker Ético / Blue & Red Team.
+- 🎓 **Formação:** Bacharelado em Engenharia da Computação (UNINASSAU) & Técnico em Redes (ETE GEC).
+- 🚀 **Especialização Ativa:** *Santander Bootcamp Cibersegurança* (DIO).
+- ⚖️ **Ética:** Todos os testes, scans e análises são realizados exclusivamente em ambientes controlados e autorizados.
 
+---
+
+## 🔬 Laboratório Prático Ativo (`LAB-SEC-01`)
+
+Mantenho um ambiente de laboratório isolado e ativo para simulações e auditorias contínuas:
+- **Host / Virtualização:** Windows 11 + Ubuntu 24.04 LTS (VirtualBox em modo *Bridge*).
+- **Hardening & Defesa:** Firewall UFW em política *Deny-All*, auditoria de portas, neutralização de serviços desnecessários (`cups`, `avahi-daemon`).
+- **Análise & Tráfego:** Inspeção de pacotes HTTP/TCP via Wireshark, varreduras com Nmap e análise de logs de autenticação (`auth.log`).
+
+---
+
+## 🛠️ Arsenal Técnico (Hard Skills)
+
+### Redes & Defesa
+![Linux](https://img.shields.io/badge/Linux_Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-000000?style=for-the-badge&logo=target&logoColor=white)
+![Firewall UFW](https://img.shields.io/badge/UFW_Firewall-FFA500?style=for-the-badge&logo=shield&logoColor=black)
+
+### Automação & Ferramentas
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Bash Script](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+---
+
+## 📊 Estatísticas & Constância
 <div align="center">
-  <a href="https://github.com/ArthurSous4">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=ArthurSous4&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArthurSous4&layout=compact&langs_count=7&theme=tokyonight"/>
+  <!-- Medidor de Sequência Diária (Streak) -->
+  <img height="180em" src="https://streak-stats.demolab.com/?user=ArthurSous4&theme=tokyonight&hide_border=false" alt="Arthur's GitHub Streak" />
+  
+  <!-- Linguagens Mais Utilizadas -->
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArthurSous4&layout=compact&theme=tokyonight&hide_border=false" alt="Top Languages" />
+</div>
+<br>
+<div align="center">
+  <!-- Gráfico de Atividade Recente -->
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=ArthurSous4&theme=tokyo-night&area=true&hide_border=false" alt="Activity Graph" />
 </div>
 
-## Aprendendo:
+---
 
-<div align="center"><br>
-   <a href="https://www.oracle.com/java/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/java-colored.svg" width="36" height="36" alt="Java" /></a>
- <a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" /></a>
-    <a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a>
-    <a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" /></a>
-     <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="Javascript" /></a>
-    <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="36" height="36" alt="MySQL" /></a>
+## 🌐 Conecte-se Comigo
 
-## Técnologias Utilizadas:
-
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white) ![SpringBoot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-
-### Redes sóciais
-
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/4rthur_lucas28/) 
-[![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arthur-lucas-12b286195)
-
-## Cursando:
- 
-## ⌛🎓Engenharia da computação 10/10
-   (UNINASSAU GRAÇAS; RECIFE-PE)
-
-## Cursado:
-
-## 🚀 Condomínio Digital 4.0
-   (Softex Porto Digital; RECIFE_PE)
-
-## 🎓Técnico em Redes de Computadores 
-   (ETE GEC)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arthur-lucas-12b286195)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/4rthur_lucas28/)
 
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=193549&height=120&section=footer"/>
