@@ -51,17 +51,16 @@ Mantenho um ambiente de laboratório isolado e ativo para simulações e auditor
 
 ## 📊 Estatísticas & Constância
 <div align="center">
-  <!-- Medidor de Sequência Diária (Streak) -->
-  <img height="180em" src="https://streak-stats.demolab.com/?user=ArthurSous4&theme=tokyonight&hide_border=false" alt="Arthur's GitHub Streak" />
   
-  <!-- Linguagens Mais Utilizadas -->
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArthurSous4&layout=compact&theme=tokyonight&hide_border=false" alt="Top Languages" />
+  <a href="https://git.io/streak-stats">
+    <img height="180em" src="https://streak-stats.demolab.com/?user=ArthurSous4&theme=tokyonight&hide_border=true&locale=en" alt="Arthur's GitHub Streak" />
+  </a>
+
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArthurSous4&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top Languages" />
+  
 </div>
+
 <br>
-<div align="center">
-  <!-- Gráfico de Atividade Recente -->
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=ArthurSous4&theme=tokyo-night&area=true&hide_border=false" alt="Activity Graph" />
-</div>
 
 ---
 
